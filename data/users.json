@@ -1,0 +1,37 @@
+[
+    {
+        "user_id": "101",
+        "name": "Aaryan Rajput",
+        "email": "aaryanrajput0212@gmail.com"
+    },
+    {
+        "user_id": "201",
+        "name": "Abhiraj singh Bais",
+        "email": "Abhiraj011@gmail.com"
+    },
+    {
+        "user_id": "301",
+        "name": "Abhinav Gupta",
+        "email": "Abhinav123@gmail.com"
+    },
+    {
+        "user_id": "401",
+        "name": "Vaibhav",
+        "email": "Vaibhav@gmail.com"
+    },
+    {
+        "user_id": "501",
+        "name": "Abhinav",
+        "email": "abhinav@gmai.com"
+    },
+    {
+        "user_id": "701",
+        "name": "Aman",
+        "email": "Aman@gmail.com"
+    },
+    {
+        "user_id": "deweshsingh",
+        "name": "Dewesh",
+        "email": ""
+    }
+]
